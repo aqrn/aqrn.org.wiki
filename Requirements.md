@@ -40,5 +40,5 @@
 * MUST
   * Store sensitive development keys/passwords offline
   * Install SSL security certificate
- * SHOULD
+* SHOULD
   * Set secure cookies if cookies are used
