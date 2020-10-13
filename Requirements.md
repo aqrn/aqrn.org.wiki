@@ -10,13 +10,11 @@
 # Functional
 * Accept zip code from user
 * Accept city name from user
-* Display health recommendations 
+* Display health recommendations based on user input
 * Display color key 
-* Display “no data found” screen if API returns with nothing
-* Display list of 10 most populated US cities current air quality list at bottom of page or on separate page
-* Load data for the city user enters 
-* Ask “remember my city” cookie
-* Display historical data for user entered city below current days results (last 7 days)
+* Display “no data found” screen if API returns with nothing based user input
+* Display historical data based on user input
+* Display data for most populated cities
 
 # Interface
 * Request air quality data for user inputted location via API call
