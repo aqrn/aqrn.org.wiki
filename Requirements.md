@@ -10,6 +10,8 @@
 # Functional
 * MUST
   * Accept zip code from user
+  * Display a single AQI rating 
+  * Display full report details that contributed to the AQI
   * Display health recommendations based on user input
   * Display color key 
   * Display “no data found” screen if API returns with nothing based user input
