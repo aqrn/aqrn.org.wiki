@@ -6,9 +6,6 @@
   * Let the user input their location
 * SHOULD
   * Let the user save their location
-* COULD
-
-# Data
 
 # Functional
 * MUST
@@ -17,10 +14,15 @@
   * Display color key 
   * Display “no data found” screen if API returns with nothing based user input
   * Display historical data based on user input
+  *Accept data for following pollutants: O3, pm25, pm10, co, no2, so2
 * SHOULD
   * Display list of current data for additional US cities
 * COULD
   * Accept city name from user
+
+# Nonfunctional
+* MUST
+  * Maintain 99.9% uptime 
 
 # Interface
 * MUST
@@ -29,7 +31,7 @@
 
 # Design
 * MUST
-  * Use responsive, mobile-first layout
+  * Use single-page, responsive, mobile-first layout
   * Display correctly in all modern desktop and mobile browsers
 
 # Legal
