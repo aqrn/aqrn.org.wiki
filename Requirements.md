@@ -16,7 +16,7 @@
   * Display color key 
   * Display “no data found” screen if API returns with nothing based user input
   * Display historical data based on user input
-  *Accept data for following pollutants: O3, pm25, pm10, co, no2, so2
+  * Accept data for following pollutants: O3, pm25, pm10, co, no2, so2
 * SHOULD
   * Display list of current data for additional US cities
 * COULD
