@@ -3,21 +3,24 @@
 
 # User
 * MUST
-  * Let the user input their location
+  * Let user input their location
 * SHOULD
-  * Let the user save their location
+  * Let user save their location
 
 # Functional
 * MUST
   * Accept zip code from user
-  * Display a single AQI rating 
-  * Display full report details that contributed to the AQI
+  * Ensure zip code is valid
+  * Display a single AQI rating based on user input
+  * Display all data received based on user input
+  * Handle data for the following pollutants: O3, pm25, pm10, co, no2, so2
   * Display health recommendations based on user input
-  * Display color key 
-  * Display “no data found” screen if API returns with nothing based user input
-  * Display historical data based on user input
-  * Accept data for following pollutants: O3, pm25, pm10, co, no2, so2
+  * Display color key for AQI categories 
+  * Make AQI category based on user input available as body class for CSS styling
+  * Display message if API returns with nothing based user input
+
 * SHOULD
+  * Display historical data based on user input
   * Display list of current data for additional US cities
 * COULD
   * Accept city name from user
@@ -34,11 +37,12 @@
 # Design
 * MUST
   * Use single-page, responsive, mobile-first layout
-  * Display correctly in all modern desktop and mobile browsers
+  * Must be accessible in all modern desktop and mobile browsers
 
 # Legal
 * MUST
   * Display notice that data is from a third party source 
+  * Display notice if cookies are used
 
 # Security
 * MUST
