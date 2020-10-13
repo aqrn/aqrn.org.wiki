@@ -18,7 +18,6 @@
   * Display color key for AQI categories 
   * Make AQI category based on user input available as body class for CSS styling
   * Display message if API returns with nothing based user input
-
 * SHOULD
   * Display historical data based on user input
   * Display list of current data for additional US cities
