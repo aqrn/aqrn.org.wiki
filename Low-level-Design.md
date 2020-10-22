@@ -1,5 +1,5 @@
 ## User input
-The user will enter their zip code into an HTML5 tel input to capture a 5-digit zip code with leading zeros.
+The user will enter their zip code into an HTML5 `tel` input to capture a 5-digit zip code with leading zeros.
 
 ```
 <input type="tel" id="zip_code" name="zip_code" placeholder="55555" pattern="[0-9]{5}" required />
