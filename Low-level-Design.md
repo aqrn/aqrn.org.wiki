@@ -1,11 +1,14 @@
-# AQRN City class
+## City class
 After obtaining a zip code from the user, the AQRN program will initialize a new instance of the `City` class. The `City` constructor accepts an integer (zip code).
 
-## Class methods
+The API requests will be made by the constructor via class methods.
 
-### request_realtime_report()
-### request_historical_report()
+### Methods
 
+* **request_realtime_report()**
+* **request_historical_report()**
+
+### Properties
 
 ## Handling variances in the API response
 
