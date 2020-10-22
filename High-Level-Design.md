@@ -7,6 +7,22 @@
 
 ### User Interface
 
+**Home**
+
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/home.jpg" width=800px />
+
+**Home with user input**
+
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/home-input.jpg" width=800px />
+
+**Report**
+
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/report.jpg" width=800px />
+
+**Report with expanded color key**
+
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/report-expanded-key.jpg" width=800px />
+
 ### Internal Interface
 
 ### External Interface
