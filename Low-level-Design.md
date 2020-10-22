@@ -1,14 +1,33 @@
-## City class
-After obtaining a zip code from the user, the AQRN program will initialize a new instance of the `City` class. The `City` constructor accepts an integer (zip code).
+## User input
+The user will enter their zip code into an HTML5 tel input to capture a 5-digit zip code with leading zeros.
 
-The API requests will be made by the constructor via class methods.
+```
+<input type="tel" id="zip_code" name="zip_code" placeholder="55555" pattern="[0-9]{5}" required />
+```
+
+## City class
+After obtaining a zip code from the user, the AQRN program will initialize a new instance of the `City` class. 
+
+### Constructor
+* Integer parameter (zip code)
+* Makes API request via class methods
 
 ### Methods
 
 * **request_realtime_report()**
+  * method description
 * **request_historical_report()**
+  * method description
 
 ### Properties
+
+If the API responds with an AQI for a pollutant, the method will save it to the class property. If there is no data for a pollutant, its property will remain -1.
+* O3
+* pm25
+* pm10
+* co
+* no2
+* so2
 
 ## Handling variances in the API response
 
@@ -23,6 +42,8 @@ From AirNowAPI FAQ:
 > * Forecasts may cover one or more pollutants (e.g. ozone, PM2.5).
 > * Forecasts may include an AQI number (e.g., 51) or simply an AQI category (e.g., Moderate or Unhealthy).
 > * A forecast discussion may or may not be included.
+
+Possible return values (pollutants) that must be handled: O3, pm25, pm10, co, no2, so2
 
 From the EPA site:
 
