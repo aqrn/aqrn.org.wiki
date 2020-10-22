@@ -10,6 +10,7 @@ After obtaining a zip code from the user, the AQRN program will initialize a new
 
 ### Constructor
 * Integer parameter (zip code)
+* Initialize all pollutant properties to `-1`
 * Makes API request via class methods
 
 ### Methods
@@ -21,7 +22,7 @@ After obtaining a zip code from the user, the AQRN program will initialize a new
 
 ### Properties
 
-If the API responds with an AQI for a pollutant, the method will save it to the class property. If there is no data for a pollutant, its property will remain -1.
+If the API responds with an AQI for a pollutant, the method will save it to the class property. If there is no data for a pollutant, its property will remain `-1`.
 * O3
 * pm25
 * pm10
