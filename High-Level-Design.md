@@ -36,4 +36,4 @@ For this project, we are using a layered client/server architecture with Python/
 No database is necessary for our project, as we are pulling data from an external database via the AirNow API.
 
 ### Data Flow Diagram
-<img src="https://github.com/aqrn/aqrn.org/blob/main/Diagrams/CSC 470 Data Flow.jpg" width=800px />
+<img src="https://github.com/aqrn/aqrn.org/blob/main/Diagrams/CSC470-Data-Flow.jpg" width=800px />
