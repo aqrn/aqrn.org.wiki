@@ -30,9 +30,7 @@ If the API responds with an AQI for a pollutant, the method will save it to the 
 * no2
 * so2
 
-## Handling variances in the API response
-
-The AQRN City class will  
+## Handling variances in the API response 
 
 From AirNowAPI FAQ: 
 
