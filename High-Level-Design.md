@@ -37,3 +37,9 @@ No database is necessary for our project, as we are pulling data from an externa
 
 ### Data Flow Diagram
 <img src="https://github.com/aqrn/aqrn.org/blob/main/Diagrams/CSC470-Data-Flow.png" width=800px />
+
+### Class Diagram
+<img src="https://github.com/aqrn/aqrn.org/blob/main/Diagrams/CSC470-Class-Diagram.png" width=800px />
+
+### Activity Diagram
+<img src="https://github.com/aqrn/aqrn.org/blob/main/Diagrams/CSC470-Activity-Diagram.png" width=800px />
