@@ -5,4 +5,5 @@
   * [Requirements](https://github.com/aqrn/aqrn.org/wiki/Requirements)
 * [High-level design](https://github.com/aqrn/aqrn.org/wiki/High-Level-Design)
 * [Low-level design](https://github.com/aqrn/aqrn.org/wiki/Low-level-Design)
+* [Testing](https://github.com/aqrn/aqrn.org/wiki/Testing)
 
