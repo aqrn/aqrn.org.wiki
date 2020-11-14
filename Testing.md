@@ -12,7 +12,7 @@
 ### Integration Testing
 
 ### Automated Testing
-* Test load
+* Test load - what happens when more than 500 api calls are made within an hour?
 
 ### Component Interface Testing
 * Make sure main program is properly requesting data from AirNow
