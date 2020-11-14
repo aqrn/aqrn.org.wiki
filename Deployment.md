@@ -12,7 +12,7 @@ Software included in the droplet:
 ## Parallel Testing
 We are using a `dev` branch to work on changes locally. When we are ready to push changes to the production environment, we follow this process:
 
-1. Commit the changes to the `dev` branch (or branch of choice)
+1. Commit and push the changes to the `dev` branch (or branch of choice)
 2. Switch to `main` branch
 ```
 git checkout main
