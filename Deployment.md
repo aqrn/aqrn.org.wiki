@@ -1,13 +1,20 @@
 ## Server environment
 We deployed [aqrn.org](https://aqrn.org) via a DigitalOcean Marketplace 1-Click App (Django Droplet): https://marketplace.digitalocean.com/apps/django
 
-Software included in the droplet:
+### Software included in the droplet:
 * Django 2.2.12
 * Nginx 1.17.10
 * Certbot 0.40.0
 * Gunicorn 20.0.4
 * Postgres 12
 * Postfix 3.4.10
+
+### Obtaining a Let's Encrypt SSL certificate 
+On the server, we ran this command and followed the prompts:
+```
+sudo certbot --nginx 
+```
+All **http** requests will be reidrected to use **https**.
 
 ## Parallel Testing
 We are using a `dev` branch to work on changes locally. When we are ready to push changes to the production environment, we follow this process:
