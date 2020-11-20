@@ -1,6 +1,10 @@
 ### Renewing Let's Encrypt SSL certificate 
 The SSL certificate will automatically renew every 3 months via a `cron job` automatically created by [certbot](https://certbot.eff.org/lets-encrypt/ubuntufocal-nginx.html).
 
+### TODO:
+* Analyze server specs and assess whether there are security concerns we should be on top of / whether or not DigitalOcean will automatically update things like the `nginx` server and `gunicorn`
+* Make following plan more specific to the project (i.e. use the repo [Issue](https://github.com/aqrn/aqrn.org/issues) feature?)
+
 ## Maintenance Plan
 
 **Types of Maintenance: **Bugs corrections and version upgrades
