@@ -1,16 +1,26 @@
 ### Unit Testing
 * Does the app ensure that the zip code is valid?
-* Test City constructor/parse_realtime_report - make sure that fields match what was returned in the API query
+* Test City constructor
+  * Error detection has been added to check for failure when initializing a City object
+  * An error screen displays if City object is unable to init
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/error_city-object-init-failed.png" width=450px style="display:block;" />
+
+* Make sure city fields match what was returned in the API query
 * Ensure that incorrect zip codes bring up the “No results found!” error message
 * Ensure that parse_realtime_report converts “Unhealthy for Sensitive Groups” to “Mildly Unhealthy”
 * Test request_realtime_report( )
 * Test request_historical_report( )
 * Test get_populated_city_reports( ) - ensure that it gets results for all of them
+* Test load - what happens when more than 500 api calls are made within an hour?
+  * One version of a load test was preformed manually by adding 500+ codes to the zip_codes list in the `get_historical_reports()` function.
+  * If the API responds with a status code of 429, the limit has been reached, and an error screen will display.
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/error_API-overloaded.png" width=450px style="display:block;" />
 
 ### Integration Testing
 
 ### Automated Testing
-* Test load - what happens when more than 500 api calls are made within an hour?
+* Test load
+
 
 ### Component Interface Testing
 * Make sure main program is properly requesting data from AirNow
