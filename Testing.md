@@ -6,8 +6,6 @@
 * Test request_realtime_report( )
 * Test request_historical_report( )
 * Test get_populated_city_reports( ) - ensure that it gets results for all of them
-* Does the “remember my city” cookie work properly?
-
 
 ### Integration Testing
 
@@ -28,20 +26,15 @@
 * Click on each city in “top 10” city list and verify that links work/display information
 * Search valid zip code and visually verify results
 * Search invalid zip code and visually verify results
-* Check that app remembers “my city”
 
 
 ### Acceptance Testing
-* Does the app let a user input their location?
-* Does the app let the user save their location via a cookie?
 * Does the app display the max AQI index?
 * Does the app display all the air quality information received?
 * Does it display health recommendations?
 * Does it display a color key for AQI?
-* Does it display correctly in desktop and mobile browsers?
+* Does it display correctly in desktop and mobile browsers? (Firefox, Chrome, Safari, Edge, iOS, Android, etc.)
 * Does it display notice that air quality data is from a third-party source?
-* Does it display cookie consent notice?
-* Does it use secure cookies?
 * Does it have an SSL security certificate?
 * Does it store sensitive development keys/passwords offline?
 
