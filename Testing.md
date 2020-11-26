@@ -12,8 +12,8 @@
 * Test request_historical_report( )
 * Test get_populated_city_reports( ) - ensure that it gets results for all of them
 * Test load - what happens when more than 500 api calls are made within an hour?
-  * One version of a load test was preformed manually by adding 500+ codes to the zip_codes list in the `get_historical_reports()` function.
-  * If the API responds with a status code of 429, the limit has been reached, and an error screen will display.
+  * One version of a load test was preformed manually by adding 500+ codes to the zip_codes list in the `get_populated_city_reports()` function and disabling the requests_cache
+  * If the API responds with a status code of 429, the limit has been reached, and an error screen will display
 <img src="https://github.com/aqrn/aqrn.org/blob/main/UI/error_API-overloaded.png" width=450px style="display:block;" />
 
 ### Integration Testing
