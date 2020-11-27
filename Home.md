@@ -8,3 +8,4 @@
 * [Deployment](https://github.com/aqrn/aqrn.org/wiki/Deployment)
 * [Testing](https://github.com/aqrn/aqrn.org/wiki/Testing)
 * [Maintenance](https://github.com/aqrn/aqrn.org/wiki/Maintenance)
+* [Summary](https://github.com/aqrn/aqrn.org/wiki/Summary)
