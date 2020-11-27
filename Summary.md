@@ -1,0 +1,23 @@
+# Lessons Learned
+Brin - One lesson I learned is that it is helpful to communicate about the syntax and content of VCS commit messages and how to do branches and merging.  This is a potential issue that I had not anticipated, but I realized that different people and teams have different methods of using VCS and it is important to communicate well about that even before starting to use a VCS.
+
+A second lesson is the importance of performing different kinds of testing and the difficulty of comprehensive testing.  Incorporating each of the different types of testing from the book into our testing plan was very helpful, but also helped me to reflect on how each component of the system needs to be looked at multiple ways when testing. Obviously, you can't test absolutely everything, but even in a relatively small application like ours, there was still quite a bit of testing that needed to be performed and we could have done even more then we did.
+
+On the other hand, I think we did several things quite well. Discord turned out to be an easy and effective way for us to communicate. The bi-weekly check-ins that we implemented in the last few weeks of the semester helped me to stay accountable because I had defined goals and deadlines. We also used our VCS early and often. Our requirements were quite well-defined and we had to do very few modifications. 
+
+# Technical Decisions
+We decided not to implement cookies. The rationale for this decision was that the only item we would store in the cookie was the user's "home city" and a user can simply bookmark the appropriate URL for their city.  
+
+
+# Roles and Accomplishments
+Jessica - Executive Sponsor, Developer, UI Designer.
+
+Jessica handled a large portion of the development. She researched how to deploy the app and deployed it using Digital Ocean. She also handled pushing changes from the git repository to the app after it was deployed.
+
+Samantha - Developer, Maintenance Manager.
+
+Samantha assisted in writing the HTML and CSS code and created a maintenance plan for the app.
+
+Brin - Project Manager, Developer, Tester.
+
+Brin assisted in development. She also created a testing plan and performed the bulk of the testing.
