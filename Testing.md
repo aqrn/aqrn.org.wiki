@@ -30,9 +30,22 @@
 <img src="https://github.com/aqrn/aqrn.org/blob/main/UI/error_API-overloaded.png" width=450px style="display:block;" />
 
 * Test user load
-  * Tested using Locust, generating 250 users (one per second) on a local machine using randomly generated zip codes.  The Locust code is also in the development branch of the repository. Results:
-<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/Locust_Test.png" width=450px style="display:block;" />
+  * Tested using [Locust](https://locust.io/). The Locust code is also in the development branch of the repository. We tested by spawning 100, 250 and 500 users, one per second. This test was done locally so further testing using remote machines would also be helpful. Results for 150 users:
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/Locust_Test3.png" width=500px style="display:block;" />
 
+For 250 users:
+
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/Locust_Test.png" width=500px style="display:block;" />
+
+For 500 users:
+
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/Locust_Test2.png" width=500px style="display:block;" />
+
+As seen above, the failure rate goes up quite a bit for 500 users. The failure codes are seen below (from the 150 user test):
+
+<img src="https://github.com/aqrn/aqrn.org/blob/main/UI/Failures.png" width=500px style="display:block;" />
+
+These codes show that the failures are due to an internal service error, bad gateway or gateway timeout.  So these failures are most likely due to issues with where our app is hosted, not necessarily with the app itself. If we were doing a more full-fledged version, we would need to do further testing and possibly even figure out a different deployment option. However, 250 users with a 3% failure rate is pretty respectable.
 
 ### Component Interface Testing
 * Make sure main program is properly requesting data from AirNow
