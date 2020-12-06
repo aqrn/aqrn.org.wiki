@@ -33,4 +33,4 @@ Samantha assisted in writing the HTML and CSS code and created a maintenance pla
 
 Brin - Project Manager, Developer, Tester.
 
-Brin assisted in development, created a testing plan, and performed the bulk of the testing. She also created and managed our Discord server and lead our weekly team meetings.
+Brin assisted in development, created a testing plan, and performed the bulk of the testing. She also created and managed our Discord server and led our weekly team meetings.
