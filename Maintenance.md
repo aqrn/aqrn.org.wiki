@@ -1,7 +1,3 @@
-### TODO:
-* Analyze server specs and assess whether there are security concerns we should be on top of / whether or not DigitalOcean will automatically update things like the `nginx` server and `gunicorn`
-
-
 ## Maintenance Plan
 ### Perfective
 **Specific Feature Ideas**
@@ -42,6 +38,7 @@
 
 ### Adaptive
 * Check for updates to various aspects of the system every two to three months
+* Analyze server specs and assess whether there are security concerns we should be on top of / whether or not DigitalOcean will automatically update things like the `nginx` server and `gunicorn`
 
 **Renewing Let's Encrypt SSL certificate**
 
